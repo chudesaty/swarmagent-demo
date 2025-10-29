@@ -1,0 +1,15 @@
+# Игнорировать всё по умолчанию
+*
+
+# Разрешить служебные файлы в корне
+!.gitignore
+!README.md
+
+# Разрешить папки демо
+!demo_app/
+!demo_app/**
+!Airtable jsons/
+!Airtable jsons/**
+
+# Системные
+.DS_Store

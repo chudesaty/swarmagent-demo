@@ -1,0 +1,62 @@
+type,a_id,a_team,a_prod,b_id,b_team,b_prod,score,signals,signals_count,cross_product,match_id,status
+conflict,D-105,Support UX,DriverApp,D-118,Supply Growth,DriverApp,,"segment, region, tension_pair_kpi, risk_vs_kpi",4,False,M-1000,new
+conflict,D-118,Supply Growth,DriverApp,A-211,Yandex Alice,Alice,,"segment, region, tension_pair_kpi, risk_vs_kpi",4,True,M-1001,new
+conflict,D-102,Quality & Safety,DriverApp,A-200,Yandex Alice,Alice,,"region, tension_pair_kpi, risk_vs_kpi",3,True,M-1002,new
+conflict,D-103,Driver Core,DriverApp,D-125,Support UX,DriverApp,,"segment, region, risk_vs_kpi",3,False,M-1003,new
+conflict,D-105,Support UX,DriverApp,D-110,Payments & Earnings,DriverApp,,"segment, tension_pair_kpi, risk_vs_kpi",3,False,M-1004,new
+conflict,D-109,Supply Growth,DriverApp,D-127,Support UX,DriverApp,,"segment, region, risk_vs_kpi",3,False,M-1005,new
+conflict,D-110,Payments & Earnings,DriverApp,D-121,Quality & Safety,DriverApp,,"region, tension_pair_kpi, risk_vs_kpi",3,False,M-1006,new
+conflict,D-110,Payments & Earnings,DriverApp,A-200,Yandex Alice,Alice,,"segment, tension_pair_kpi, risk_vs_kpi",3,True,M-1007,new
+conflict,D-118,Supply Growth,DriverApp,A-200,Yandex Alice,Alice,,"segment, tension_pair_kpi, risk_vs_kpi",3,True,M-1008,new
+conflict,D-120,Driver Core,DriverApp,D-130,Support UX,DriverApp,,"segment, region, risk_vs_kpi",3,False,M-1009,new
+conflict,D-122,Quality & Safety,DriverApp,A-200,Yandex Alice,Alice,,"segment, region, risk_vs_kpi",3,True,M-1010,new
+conflict,D-126,Support UX,DriverApp,A-214,Yandex Alice,Alice,,"region, tension_pair_kpi, risk_vs_kpi",3,True,M-1011,new
+conflict,D-103,Driver Core,DriverApp,D-106,Support UX,DriverApp,,"region, risk_vs_kpi",2,False,M-1012,new
+conflict,D-107,Incentives,DriverApp,D-116,Driver Core,DriverApp,,"region, risk_vs_kpi",2,False,M-1013,new
+conflict,D-113,Quality & Safety,DriverApp,D-114,Supply Growth,DriverApp,,"region, risk_vs_kpi",2,False,M-1014,new
+conflict,D-119,Incentives,DriverApp,D-130,Support UX,DriverApp,,"region, risk_vs_kpi",2,False,M-1015,new
+duplicate,A-203,Yandex Alice,Alice,A-217,Yandex Alice,Alice,100.0,"kpi_family, stage, segment, region, theme, goal_overlap",6,False,M-1016,new
+duplicate,A-201,Yandex Alice,Alice,A-208,Yandex Alice,Alice,81.0,"kpi_family, stage, theme, goal_overlap",4,False,M-1017,new
+duplicate,A-207,Yandex Alice,Alice,A-214,Yandex Alice,Alice,80.0,"kpi_family, stage, theme, goal_overlap",4,False,M-1018,new
+duplicate,A-206,Yandex Alice,Alice,A-213,Yandex Alice,Alice,78.0,"kpi_family, stage, theme, goal_overlap",4,False,M-1019,new
+duplicate,A-204,Yandex Alice,Alice,A-211,Yandex Alice,Alice,76.0,"kpi_family, segment, theme, goal_overlap",4,False,M-1020,new
+duplicate,D-104,Driver Core,DriverApp,D-120,Driver Core,DriverApp,75.0,"kpi_family, region, theme, goal_overlap",4,False,M-1021,new
+duplicate,A-204,Yandex Alice,Alice,A-218,Yandex Alice,Alice,67.0,"kpi_family, stage, segment, region, theme",5,False,M-1022,new
+duplicate,D-113,Quality & Safety,DriverApp,D-121,Quality & Safety,DriverApp,67.0,"kpi_family, stage, region, theme",4,False,M-1023,new
+duplicate,D-108,Driver Core,DriverApp,D-116,Driver Core,DriverApp,67.0,"kpi_family, theme, goal_overlap",3,False,M-1024,new
+duplicate,A-205,Yandex Alice,Alice,A-219,Yandex Alice,Alice,63.0,"kpi_family, stage, segment, region, theme",5,False,M-1025,new
+duplicate,A-202,Yandex Alice,Alice,A-209,Yandex Alice,Alice,63.0,"kpi_family, stage, region, theme",4,False,M-1026,new
+duplicate,A-203,Yandex Alice,Alice,A-210,Yandex Alice,Alice,63.0,"kpi_family, stage, region, theme",4,False,M-1027,new
+duplicate,A-210,Yandex Alice,Alice,A-217,Yandex Alice,Alice,63.0,"kpi_family, stage, region, theme",4,False,M-1028,new
+duplicate,A-202,Yandex Alice,Alice,A-216,Yandex Alice,Alice,60.0,"kpi_family, stage, segment, theme",4,False,M-1029,new
+duplicate,A-201,Yandex Alice,Alice,A-215,Yandex Alice,Alice,54.0,"kpi_family, segment, region, theme",4,False,M-1030,new
+duplicate,A-205,Yandex Alice,Alice,A-212,Yandex Alice,Alice,50.0,"kpi_family, stage, theme",3,False,M-1031,new
+duplicate,A-209,Yandex Alice,Alice,A-216,Yandex Alice,Alice,50.0,"kpi_family, stage, theme",3,False,M-1032,new
+duplicate,A-211,Yandex Alice,Alice,A-218,Yandex Alice,Alice,50.0,"kpi_family, segment, theme",3,False,M-1033,new
+synergy,D-110,Payments & Earnings,DriverApp,D-118,Supply Growth,DriverApp,100.0,"kpi_family, stage, segment, goal_overlap",4,False,M-1034,new
+synergy,D-112,Support UX,DriverApp,D-128,Payments & Earnings,DriverApp,100.0,"kpi_family, stage, segment, goal_overlap",4,False,M-1035,new
+synergy,D-119,Incentives,DriverApp,D-127,Support UX,DriverApp,100.0,"kpi_family, stage, region, goal_overlap",4,False,M-1036,new
+synergy,D-122,Quality & Safety,DriverApp,D-130,Support UX,DriverApp,100.0,"kpi_family, stage, segment, goal_overlap",4,False,M-1037,new
+synergy,D-102,Quality & Safety,DriverApp,D-110,Payments & Earnings,DriverApp,100.0,"kpi_family, stage, goal_overlap",3,False,M-1038,new
+synergy,D-102,Quality & Safety,DriverApp,D-118,Supply Growth,DriverApp,100.0,"kpi_family, stage, goal_overlap",3,False,M-1039,new
+synergy,D-105,Support UX,DriverApp,D-129,Incentives,DriverApp,100.0,"kpi_family, stage, goal_overlap",3,False,M-1040,new
+synergy,D-108,Driver Core,DriverApp,D-124,Supply Growth,DriverApp,100.0,"kpi_family, stage, goal_overlap",3,False,M-1041,new
+synergy,D-115,Driver Core,DriverApp,D-123,Payments & Earnings,DriverApp,100.0,"kpi_family, region, goal_overlap",3,False,M-1042,new
+synergy,D-101,Driver Core,DriverApp,D-109,Supply Growth,DriverApp,100.0,"kpi_family, goal_overlap",2,False,M-1043,new
+synergy,D-116,Driver Core,DriverApp,D-124,Supply Growth,DriverApp,100.0,"kpi_family, goal_overlap",2,False,M-1044,new
+synergy,D-113,Quality & Safety,DriverApp,D-129,Incentives,DriverApp,58.0,"kpi_family, stage, segment, region",4,False,M-1045,new
+synergy,D-111,Supply Growth,DriverApp,D-119,Incentives,DriverApp,53.0,"kpi_family, stage, segment, region",4,False,M-1046,new
+synergy,D-121,Quality & Safety,DriverApp,D-129,Incentives,DriverApp,50.0,"kpi_family, stage, region",3,False,M-1047,new
+synergy,A-212,Yandex Alice,Alice,A-219,Yandex Alice,Alice,48.0,"kpi_family, stage",2,False,M-1048,new
+synergy,D-106,Support UX,DriverApp,D-130,Support UX,DriverApp,47.0,"kpi_family, stage",2,False,M-1049,new
+synergy,D-106,Support UX,DriverApp,D-122,Quality & Safety,DriverApp,45.0,"kpi_family, stage, region",3,False,M-1050,new
+synergy,D-109,Supply Growth,DriverApp,D-117,Supply Growth,DriverApp,45.0,"kpi_family, stage",2,False,M-1051,new
+synergy,D-111,Supply Growth,DriverApp,D-127,Support UX,DriverApp,43.0,"kpi_family, stage, region",3,False,M-1052,new
+synergy,A-200,Yandex Alice,Alice,A-204,Yandex Alice,Alice,43.0,"kpi_family, stage, segment",3,False,M-1053,new
+synergy,A-200,Yandex Alice,Alice,A-218,Yandex Alice,Alice,43.0,"kpi_family, stage, segment",3,False,M-1054,new
+synergy,A-204,Yandex Alice,Alice,A-207,Yandex Alice,Alice,43.0,"kpi_family, segment, region",3,False,M-1055,new
+synergy,D-105,Support UX,DriverApp,D-113,Quality & Safety,DriverApp,43.0,"kpi_family, stage",2,False,M-1056,new
+synergy,D-105,Support UX,DriverApp,D-121,Quality & Safety,DriverApp,43.0,"kpi_family, stage",2,False,M-1057,new
+synergy,A-200,Yandex Alice,Alice,A-207,Yandex Alice,Alice,43.0,"kpi_family, segment",2,False,M-1058,new
+synergy,D-103,Driver Core,DriverApp,D-119,Incentives,DriverApp,42.0,"kpi_family, stage",2,False,M-1059,new
+synergy,D-103,Driver Core,DriverApp,D-127,Support UX,DriverApp,40.0,"kpi_family, stage",2,False,M-1060,new

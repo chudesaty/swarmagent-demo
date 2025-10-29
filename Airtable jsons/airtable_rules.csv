@@ -1,0 +1,9 @@
+rule_name,type,value
+synergy_min_similarity,int,60
+synergy_required_signals,int,2
+duplicate_threshold_intra,int,50
+duplicate_threshold_inter,int,75
+conflict_min_signals,int,2
+conflict_strong_signal_required,bool,true
+conflicts_cap_per_team,int,3
+cross_goal_overlap_threshold,float,0.50

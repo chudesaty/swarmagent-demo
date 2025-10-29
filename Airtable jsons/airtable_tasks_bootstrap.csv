@@ -1,0 +1,53 @@
+task_id,product,team,segment,stage,region,kpi,kpi_family,kpi_direction,theme,goal,timeline_start,timeline_end,risks,owner_name,owner_role,owner_team,owner_tg
+D-100,DriverApp,Supply Growth,профи,назначение,RU-REG,acceptance rate,acceptance,+,онбординг,уменьшить неопределённость первых сессий,2025-01-14,2025-02-15,cancellations,Дмитрий Орлов,PM,Supply Growth,@d_orlov
+D-101,DriverApp,Driver Core,вечерние смены,онлайн,RU-REG,online time,supply_time,+,инцентивы,увеличить время в онлайне в пиках,2025-02-25,2025-03-28,NPS driver; cancellations,Екатерина Морозова,PM,Driver Core,@katya_mrz
+D-102,DriverApp,Quality & Safety,утренние смены,назначение,RU-MSK,ARPU driver,revenue,+,ценообразование,настроить минимальную цену,2025-01-25,2025-03-13,acceptance rate; cancellations; NPS driver,Анна Лебедева,PM,Quality & Safety,@anna_lb
+D-103,DriverApp,Driver Core,пригород,назначение,RU-MSK,NPS driver,satisfaction,+,fairness,повысить прозрачность правил,2025-06-12,2025-08-01,ARPU driver; acceptance rate,Екатерина Морозова,PM,Driver Core,@katya_mrz
+D-104,DriverApp,Driver Core,пригород,завершение,SPB,safety score,safety,+,безопасность,снизить усталость,2025-01-14,2025-02-20,completion rate; acceptance rate,Екатерина Морозова,PM,Driver Core,@katya_mrz
+D-105,DriverApp,Support UX,профи,пост-трип,SPB,NPS driver,satisfaction,+,поддержка,ускорить разбор спорных,2025-02-07,2025-03-26,,Иван Кузнецов,PM,Support UX,@ivan_kz
+D-106,DriverApp,Support UX,вечерние смены,выполнение,RU-MSK,completion rate,completion,+,AB-тесты,повысить успешные завершения,2025-05-30,2025-07-17,NPS driver,Иван Кузнецов,PM,Support UX,@ivan_kz
+D-107,DriverApp,Incentives,вечерние смены,назначение,RU-REG,completion rate,completion,+,качество_поиска,учитывать предпочтения,2025-07-03,2025-08-04,acceptance rate,Павел Сафонов,PM,Incentives,@pavel_saf
+D-108,DriverApp,Driver Core,пригород,онлайн,SPB,acceptance rate,acceptance,+,онбординг,улучшить понимание районов,2025-06-25,2025-08-11,cancellations,Екатерина Морозова,PM,Driver Core,@katya_mrz
+D-109,DriverApp,Supply Growth,утренние смены,ожидание,SPB,online time,supply_time,+,инцентивы,увеличить время в онлайне в пиках,2025-03-19,2025-04-25,NPS driver; cancellations,Дмитрий Орлов,PM,Supply Growth,@d_orlov
+D-110,DriverApp,Payments & Earnings,профи,назначение,RU-REG,ARPU driver,revenue,+,ценообразование,настроить минимальную цену,2025-03-19,2025-05-04,acceptance rate; cancellations; NPS driver,Мария Белова,PM,Payments & Earnings,@maria_bl
+D-111,DriverApp,Supply Growth,центр,назначение,SPB,NPS driver,satisfaction,+,fairness,снизить ощущение несправедливости,2025-06-06,2025-07-08,ARPU driver; acceptance rate,Дмитрий Орлов,PM,Supply Growth,@d_orlov
+D-112,DriverApp,Support UX,утренние смены,подача,SPB,safety score,safety,+,безопасность,безопасное вождение,2025-02-09,2025-04-09,completion rate; acceptance rate,Иван Кузнецов,PM,Support UX,@ivan_kz
+D-113,DriverApp,Quality & Safety,новички,пост-трип,RU-REG,NPS driver,satisfaction,+,поддержка,прозрачность статусов,2025-05-28,2025-07-22,,Анна Лебедева,PM,Quality & Safety,@anna_lb
+D-114,DriverApp,Supply Growth,центр,завершение,RU-REG,completion rate,completion,+,AB-тесты,безопасные раскатки,2025-05-09,2025-06-26,NPS driver,Дмитрий Орлов,PM,Supply Growth,@d_orlov
+D-115,DriverApp,Driver Core,новички,подача,SPB,completion rate,completion,+,качество_поиска,лучший матчинг заказов,2025-06-29,2025-08-19,acceptance rate,Екатерина Морозова,PM,Driver Core,@katya_mrz
+D-116,DriverApp,Driver Core,центр,назначение,RU-REG,acceptance rate,acceptance,+,онбординг,улучшить понимание районов,2025-05-29,2025-07-19,cancellations,Екатерина Морозова,PM,Driver Core,@katya_mrz
+D-117,DriverApp,Supply Growth,центр,ожидание,RU-REG,online time,supply_time,+,инцентивы,сгладить провалы предложения,2025-03-31,2025-04-30,NPS driver; cancellations,Дмитрий Орлов,PM,Supply Growth,@d_orlov
+D-118,DriverApp,Supply Growth,профи,назначение,SPB,ARPU driver,revenue,+,ценообразование,настроить минимальную цену,2025-01-17,2025-02-22,acceptance rate; cancellations; NPS driver,Дмитрий Орлов,PM,Supply Growth,@d_orlov
+D-119,DriverApp,Incentives,центр,назначение,SPB,NPS driver,satisfaction,+,fairness,сбалансировать раздачу,2025-04-12,2025-06-10,ARPU driver; acceptance rate,Павел Сафонов,PM,Incentives,@pavel_saf
+D-120,DriverApp,Driver Core,профи,выполнение,SPB,safety score,safety,+,безопасность,снизить усталость,2025-05-22,2025-06-29,completion rate; acceptance rate,Екатерина Морозова,PM,Driver Core,@katya_mrz
+D-121,DriverApp,Quality & Safety,пригород,пост-трип,RU-REG,NPS driver,satisfaction,+,поддержка,повысить удовлетворённость,2025-04-18,2025-05-29,,Анна Лебедева,PM,Quality & Safety,@anna_lb
+D-122,DriverApp,Quality & Safety,профи,выполнение,RU-MSK,completion rate,completion,+,AB-тесты,ускорить эксперименты,2025-02-16,2025-03-22,NPS driver,Анна Лебедева,PM,Quality & Safety,@anna_lb
+D-123,DriverApp,Payments & Earnings,профи,назначение,SPB,completion rate,completion,+,качество_поиска,лучший матчинг заказов,2025-08-02,2025-09-19,acceptance rate,Мария Белова,PM,Payments & Earnings,@maria_bl
+D-124,DriverApp,Supply Growth,вечерние смены,онлайн,RU-MSK,acceptance rate,acceptance,+,онбординг,улучшить понимание районов,2025-04-19,2025-06-05,cancellations,Дмитрий Орлов,PM,Supply Growth,@d_orlov
+D-125,DriverApp,Support UX,пригород,ожидание,RU-MSK,online time,supply_time,+,инцентивы,стимулировать готовность принять заказы,2025-06-27,2025-08-23,NPS driver; cancellations,Иван Кузнецов,PM,Support UX,@ivan_kz
+D-126,DriverApp,Support UX,центр,назначение,SPB,ARPU driver,revenue,+,ценообразование,снизить долю убыточных коротких поездок,2025-08-20,2025-10-16,acceptance rate; cancellations; NPS driver,Иван Кузнецов,PM,Support UX,@ivan_kz
+D-127,DriverApp,Support UX,утренние смены,назначение,SPB,NPS driver,satisfaction,+,fairness,сбалансировать раздачу,2025-04-12,2025-05-15,ARPU driver; acceptance rate,Иван Кузнецов,PM,Support UX,@ivan_kz
+D-128,DriverApp,Payments & Earnings,утренние смены,подача,RU-MSK,safety score,safety,+,безопасность,безопасное вождение,2025-01-19,2025-02-24,completion rate; acceptance rate,Мария Белова,PM,Payments & Earnings,@maria_bl
+D-129,DriverApp,Incentives,новички,пост-трип,RU-REG,NPS driver,satisfaction,+,поддержка,ускорить разбор спорных,2025-01-15,2025-02-17,,Павел Сафонов,PM,Incentives,@pavel_saf
+D-130,DriverApp,Support UX,профи,выполнение,SPB,completion rate,completion,+,AB-тесты,ускорить эксперименты,2025-06-08,2025-07-08,NPS driver,Иван Кузнецов,PM,Support UX,@ivan_kz
+D-131,DriverApp,Incentives,пригород,подача,RU-MSK,completion rate,completion,+,качество_поиска,сократить время подачи,2025-06-13,2025-07-21,acceptance rate,Павел Сафонов,PM,Incentives,@pavel_saf
+A-200,Alice,Yandex Alice,профи,invoke,RU-MSK,NPS,satisfaction,+,голосовой_онбординг,объяснить голосовые навыки,2025-01-31,2025-03-29,latency,Алексей Фомин,PM,Yandex Alice,@alex_fom
+A-201,Alice,Yandex Alice,профи,respond,SPB,task success rate,completion,+,контекстные_подсказки,повысить успех выполнения задач,2025-03-22,2025-04-23,privacy; latency,Ольга Романова,PM,Yandex Alice,@olga_rom
+A-202,Alice,Yandex Alice,новички,understand,RU-REG,NLU accuracy,quality,+,качество_ASR_NLU,сократить переспрашивания,2025-03-10,2025-04-24,latency,Ольга Романова,PM,Yandex Alice,@olga_rom
+A-203,Alice,Yandex Alice,новички,respond,RU-MSK,voice latency,latency,-,latency_голоса,повысить ощущение отзывчивости,2025-09-02,2025-11-01,quality,Константин Смирнов,PM,Yandex Alice,@konst_sm
+A-204,Alice,Yandex Alice,профи,invoke,RU-REG,NPS,satisfaction,+,safety_алерты_голосом,снизить стресс в поездке,2025-05-21,2025-07-19,privacy,Ольга Романова,PM,Yandex Alice,@olga_rom
+A-205,Alice,Yandex Alice,профи,post,RU-REG,CSAT,satisfaction,+,обучение_и_помощь,повысить self-service,2025-08-06,2025-09-13,,Ольга Романова,PM,Yandex Alice,@olga_rom
+A-206,Alice,Yandex Alice,профи,post,SPB,retention,retention,+,retention_механики,формировать привычку использования,2025-07-18,2025-08-24,spam,Ольга Романова,PM,Yandex Alice,@olga_rom
+A-207,Alice,Yandex Alice,профи,discover,RU-REG,NPS,satisfaction,+,голосовой_онбординг,снизить порог входа для новых пользователей,2025-07-28,2025-09-21,latency,Константин Смирнов,PM,Yandex Alice,@konst_sm
+A-208,Alice,Yandex Alice,новички,respond,RU-REG,task success rate,completion,+,контекстные_подсказки,повысить успех выполнения задач,2025-07-26,2025-09-01,privacy; latency,Константин Смирнов,PM,Yandex Alice,@konst_sm
+A-209,Alice,Yandex Alice,профи,understand,RU-REG,NLU accuracy,quality,+,качество_ASR_NLU,лучше понимать намерения,2025-01-09,2025-02-08,latency,Алексей Фомин,PM,Yandex Alice,@alex_fom
+A-210,Alice,Yandex Alice,профи,respond,RU-MSK,voice latency,latency,-,latency_голоса,ускорить фидбек,2025-06-28,2025-08-16,quality,Алексей Фомин,PM,Yandex Alice,@alex_fom
+A-211,Alice,Yandex Alice,профи,respond,SPB,NPS,satisfaction,+,safety_алерты_голосом,снизить стресс в поездке,2025-01-22,2025-02-28,privacy,Ольга Романова,PM,Yandex Alice,@olga_rom
+A-212,Alice,Yandex Alice,новички,post,RU-MSK,CSAT,satisfaction,+,обучение_и_помощь,давать пошаговые инструкции,2025-03-29,2025-05-04,,Константин Смирнов,PM,Yandex Alice,@konst_sm
+A-213,Alice,Yandex Alice,новички,post,RU-REG,retention,retention,+,retention_механики,формировать привычку использования,2025-03-31,2025-05-25,spam,Константин Смирнов,PM,Yandex Alice,@konst_sm
+A-214,Alice,Yandex Alice,новички,discover,SPB,NPS,satisfaction,+,голосовой_онбординг,снизить порог входа для новых пользователей,2025-07-21,2025-09-11,latency,Ольга Романова,PM,Yandex Alice,@olga_rom
+A-215,Alice,Yandex Alice,профи,invoke,SPB,task success rate,completion,+,контекстные_подсказки,предлагать релевантные подсказки,2025-07-23,2025-09-11,privacy; latency,Константин Смирнов,PM,Yandex Alice,@konst_sm
+A-216,Alice,Yandex Alice,новички,understand,SPB,NLU accuracy,quality,+,качество_ASR_NLU,повысить точность распознавания,2025-04-14,2025-06-06,latency,Алексей Фомин,PM,Yandex Alice,@alex_fom
+A-217,Alice,Yandex Alice,новички,respond,RU-MSK,voice latency,latency,-,latency_голоса,повысить ощущение отзывчивости,2025-01-09,2025-02-12,quality,Константин Смирнов,PM,Yandex Alice,@konst_sm
+A-218,Alice,Yandex Alice,профи,invoke,RU-REG,NPS,satisfaction,+,safety_алерты_голосом,предупреждать о рисках голосом,2025-08-01,2025-09-19,privacy,Алексей Фомин,PM,Yandex Alice,@alex_fom
+A-219,Alice,Yandex Alice,профи,post,RU-REG,CSAT,satisfaction,+,обучение_и_помощь,улучшить удовлетворённость поддержкой,2025-05-22,2025-06-25,,Алексей Фомин,PM,Yandex Alice,@alex_fom
